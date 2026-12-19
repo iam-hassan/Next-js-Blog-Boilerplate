@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@ixartz](https://github.com/ixartz) in [ixartz/Next-js-Blog-Boilerplate](https://github.com/ixartz/Next-js-Blog-Boilerplate).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
-
----
-
 # Next js Blog Boilerplate with Tailwind CSS [![Twitter](https://img.shields.io/twitter/url/https/twitter.com/cloudposse.svg?style=social&label=Follow%20%40Ixartz)](https://twitter.com/ixartz)
 
 <p align="center">
